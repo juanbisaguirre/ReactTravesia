@@ -1,0 +1,15 @@
+/* Importa las directivas base de Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos base que tenías en tu CSS original */
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    /* El color 'travesia-dark' se define en tailwind.config.js */
+    @apply font-sans antialiased text-travesia-dark;
+  }
+}
